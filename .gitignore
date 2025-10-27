@@ -1,0 +1,13 @@
+# Build results
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# SQL localdb files
+*.mdf
+*.ldf
+
+# Temporary files
+*.log

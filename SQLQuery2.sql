@@ -1,0 +1,61 @@
+﻿go
+CREATE TABLE BaoHiem_NhanVien (
+    MaBH VARCHAR(10),
+    MaNV VARCHAR(10),
+    MucDong DECIMAL(18,2),
+    PRIMARY KEY (MaBH, MaNV),
+    FOREIGN KEY (MaBH) REFERENCES BaoHiem(MaBH),
+    FOREIGN KEY (MaNV) REFERENCES NhanVien(MaNV)
+);
+go
+CREATE TABLE LoaiCong_NhanVien (
+    MaLC VARCHAR(10),
+    MaNV VARCHAR(10),
+    NgayLam DATE,
+    GioVao TIME,
+    GioRa TIME,
+    HeSoCong DECIMAL(5,2),
+    PRIMARY KEY (MaLC, MaNV, NgayLam),
+    FOREIGN KEY (MaLC) REFERENCES LoaiCong(MaLC),
+    FOREIGN KEY (MaNV) REFERENCES NhanVien(MaNV)
+);
+go
+CREATE TABLE TangCa_NhanVien (
+    MaTC VARCHAR(10),
+    MaNV VARCHAR(10),
+    NgayTangCa DATE,
+    SoGioTangCa INT,
+    PRIMARY KEY (MaTC, MaNV, NgayTangCa),
+    FOREIGN KEY (MaTC) REFERENCES TangCa(MaTC),
+    FOREIGN KEY (MaNV) REFERENCES NhanVien(MaNV)
+);
+go
+CREATE TABLE PhuCap_NhanVien (
+    MaPC VARCHAR(10),
+    MaNV VARCHAR(10),
+    TienPC DECIMAL(18,2),
+    PRIMARY KEY (MaPC, MaNV),
+    FOREIGN KEY (MaPC) REFERENCES PhuCap(MaPC),
+    FOREIGN KEY (MaNV) REFERENCES NhanVien(MaNV)
+);
+go
+CREATE TABLE Khen_NhanVien (
+    MaKT VARCHAR(10),
+    MaNV VARCHAR(10),
+    NgayKT DATE,
+    TienKT DECIMAL(18,2),
+    PRIMARY KEY (MaKT, MaNV, NgayKT),
+    FOREIGN KEY (MaKT) REFERENCES KhenThuong(MaKT),
+    FOREIGN KEY (MaNV) REFERENCES NhanVien(MaNV)
+);
+go
+CREATE TABLE KiLuat_NhanVien (
+    MaKL VARCHAR(10),
+    MaNV VARCHAR(10),
+    NgayKL DATE,
+    TienPhat DECIMAL(18,2),
+    PRIMARY KEY (MaKL, MaNV, NgayKL),
+    FOREIGN KEY (MaKL) REFERENCES KyLuat(MaKL),
+    FOREIGN KEY (MaNV) REFERENCES NhanVien(MaNV)
+);
+
