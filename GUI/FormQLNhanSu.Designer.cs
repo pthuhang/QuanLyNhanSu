@@ -52,7 +52,11 @@ namespace DemoQLNhanSu.GUI
             this.panel11 = new System.Windows.Forms.Panel();
             this.btnNhanVien = new System.Windows.Forms.Button();
             this.panel10 = new System.Windows.Forms.Panel();
+            this.panelViewQLNhanSu = new System.Windows.Forms.Panel();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.panel5 = new System.Windows.Forms.Panel();
+            this.label2 = new System.Windows.Forms.Label();
+            this.panel4 = new System.Windows.Forms.Panel();
             this.panel2.SuspendLayout();
             this.panel3.SuspendLayout();
             this.panel17.SuspendLayout();
@@ -63,7 +67,9 @@ namespace DemoQLNhanSu.GUI
             this.panel12.SuspendLayout();
             this.panel11.SuspendLayout();
             this.panel10.SuspendLayout();
+            this.panelViewQLNhanSu.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            this.panel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // panel2
@@ -254,23 +260,62 @@ namespace DemoQLNhanSu.GUI
             // panel10
             // 
             this.panel10.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(230)))), ((int)(((byte)(245)))), ((int)(((byte)(255)))));
-            this.panel10.Controls.Add(this.dataGridView1);
+            this.panel10.Controls.Add(this.panelViewQLNhanSu);
             this.panel10.Dock = System.Windows.Forms.DockStyle.Fill;
             this.panel10.Location = new System.Drawing.Point(0, 112);
             this.panel10.Name = "panel10";
             this.panel10.Size = new System.Drawing.Size(1479, 625);
             this.panel10.TabIndex = 3;
             // 
+            // panelViewQLNhanSu
+            // 
+            this.panelViewQLNhanSu.Controls.Add(this.dataGridView1);
+            this.panelViewQLNhanSu.Controls.Add(this.panel5);
+            this.panelViewQLNhanSu.Controls.Add(this.panel4);
+            this.panelViewQLNhanSu.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panelViewQLNhanSu.Location = new System.Drawing.Point(0, 0);
+            this.panelViewQLNhanSu.Name = "panelViewQLNhanSu";
+            this.panelViewQLNhanSu.Size = new System.Drawing.Size(1479, 625);
+            this.panelViewQLNhanSu.TabIndex = 1;
+            // 
             // dataGridView1
             // 
             this.dataGridView1.BackgroundColor = System.Drawing.SystemColors.ActiveCaption;
             this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.Location = new System.Drawing.Point(56, 43);
+            this.dataGridView1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.dataGridView1.GridColor = System.Drawing.SystemColors.ActiveCaption;
+            this.dataGridView1.Location = new System.Drawing.Point(148, 120);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.RowHeadersWidth = 51;
             this.dataGridView1.RowTemplate.Height = 24;
-            this.dataGridView1.Size = new System.Drawing.Size(980, 540);
-            this.dataGridView1.TabIndex = 0;
+            this.dataGridView1.Size = new System.Drawing.Size(1331, 505);
+            this.dataGridView1.TabIndex = 2;
+            // 
+            // panel5
+            // 
+            this.panel5.Dock = System.Windows.Forms.DockStyle.Left;
+            this.panel5.Location = new System.Drawing.Point(0, 120);
+            this.panel5.Name = "panel5";
+            this.panel5.Size = new System.Drawing.Size(148, 505);
+            this.panel5.TabIndex = 1;
+            // 
+            // label2
+            // 
+            this.label2.AutoSize = true;
+            this.label2.Location = new System.Drawing.Point(154, 32);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(44, 16);
+            this.label2.TabIndex = 0;
+            this.label2.Text = "label2";
+            // 
+            // panel4
+            // 
+            this.panel4.Controls.Add(this.label2);
+            this.panel4.Dock = System.Windows.Forms.DockStyle.Top;
+            this.panel4.Location = new System.Drawing.Point(0, 0);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(1479, 120);
+            this.panel4.TabIndex = 0;
             // 
             // FormQLNhanSu
             // 
@@ -295,7 +340,10 @@ namespace DemoQLNhanSu.GUI
             this.panel12.ResumeLayout(false);
             this.panel11.ResumeLayout(false);
             this.panel10.ResumeLayout(false);
+            this.panelViewQLNhanSu.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            this.panel4.ResumeLayout(false);
+            this.panel4.PerformLayout();
             this.ResumeLayout(false);
 
         }
@@ -319,7 +367,10 @@ namespace DemoQLNhanSu.GUI
         private Button btnTrinhDo;
         private Button btnBaoHiem;
         private Button btnHopDong;
+        private Panel panelViewQLNhanSu;
+        private Panel panel4;
+        private Panel panel5;
         private DataGridView dataGridView1;
-
+        private Label label2;
     }
 }

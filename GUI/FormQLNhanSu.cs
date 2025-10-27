@@ -48,7 +48,5 @@ namespace DemoQLNhanSu.GUI
                 MessageBox.Show("Lỗi khi tải dữ liệu: " + ex.Message);
             }
         }
-
-
     }
 }
